@@ -14,7 +14,7 @@ Hay dos maneras:
 1. Descarga el archivo "PICKRAY.zip" que contiene "PICKRAY.app" y extráelo.
 2. Ingresa a la herramienta web de instalación: [UVStudio Apps](https://armel.github.io/uvstudio/#apps).
 3. Conecta tu radio al PC con el cable de programación. **La radio debe estar encendida en su modo normal.**
-4. En la página, ve a **"App file (.app) / Choose file"** y busca y selecciona tu archivo "CWTX.app".
+4. En la página, ve a **"App file (.app) / Choose file"** y busca y selecciona tu archivo "PICKRAY.app".
 5. Elige el *slot* de memoria donde deseas instalar la app.
 6. Presiona el botón **Install**.
 
